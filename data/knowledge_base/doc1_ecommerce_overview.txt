@@ -1,0 +1,49 @@
+E-commerce Overview and Key Concepts
+
+E-commerce (electronic commerce) refers to the buying and selling of goods and services over the internet. It has transformed retail by enabling businesses to reach customers globally without physical stores.
+
+Key E-commerce Models:
+- B2C (Business to Consumer): Companies sell directly to end consumers (e.g. Amazon, eBay)
+- B2B (Business to Business): Companies sell to other companies
+- C2C (Consumer to Consumer): Individuals sell to other individuals (e.g. eBay marketplace)
+- D2C (Direct to Consumer): Manufacturers sell directly without intermediaries
+
+Important E-commerce Metrics:
+- Conversion Rate: Percentage of visitors who make a purchase (industry average 2-4%)
+- Average Order Value (AOV): Average amount spent per transaction
+- Customer Lifetime Value (CLV): Total revenue expected from a customer over time
+- Cart Abandonment Rate: Percentage of shoppers who add items but don't complete purchase (average 70%)
+- Return Rate: Percentage of products returned by customers (average 15-30%)
+
+E-commerce Platform Types:
+- Marketplace platforms: Amazon, eBay, Etsy
+- Self-hosted platforms: Shopify, WooCommerce, Magento
+- Social commerce: Instagram Shopping, TikTok Shop
+
+Payment Methods in E-commerce:
+- Credit and debit cards (most common)
+- Digital wallets (PayPal, Apple Pay, Google Pay)
+- Buy Now Pay Later (BNPL) services
+- Cryptocurrency payments (emerging)
+
+Shipping and Fulfillment:
+- Standard shipping (3-7 business days)
+- Express shipping (1-2 business days)
+- Same-day delivery (available in major cities)
+- Drop shipping (seller never holds inventory)
+- Fulfillment by Amazon (FBA)
+
+Customer Experience Factors:
+- Website loading speed (53% of users leave if page takes more than 3 seconds)
+- Mobile optimization (60% of e-commerce traffic is mobile)
+- Search functionality and product filtering
+- High-quality product images and descriptions
+- Customer reviews and ratings
+- Easy checkout process
+- Clear return and refund policies
+
+E-commerce Security:
+- SSL certificates for data encryption
+- PCI DSS compliance for payment processing
+- Two-factor authentication
+- Fraud detection systems

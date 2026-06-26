@@ -1,0 +1,17 @@
+langchain
+langchain-core
+langchain-community
+langchain-groq
+langchain-text-splitters
+langgraph
+chromadb
+sentence-transformers
+tavily-python
+python-dotenv
+fastapi
+uvicorn
+tiktoken
+matplotlib
+pygments
+pypdf
+fpdf2
