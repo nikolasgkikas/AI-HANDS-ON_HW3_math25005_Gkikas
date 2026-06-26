@@ -87,6 +87,7 @@ Type `quit` to exit, `new` to start a new conversation.
 | `doc3_customer_behavior.txt` | Customer segmentation, RFM, loyalty programs, CLV |
 | `doc4_pricing_strategy.txt` | Pricing strategies, discount impact on returns |
 | `doc5_ml_in_ecommerce.txt` | ML applications, return prediction, feature engineering |
+| `doc6_ecommerce_trends.pdf` | E-commerce trends, mobile commerce, AR, future outlook |
 
 Example RAG queries:
 - "What are the most common reasons for product returns?"
